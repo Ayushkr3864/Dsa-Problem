@@ -1,19 +1,20 @@
-import java.util.ArrayList;
 class Solution {
     public void rotate(int[] nums, int k) {
-        ArrayList<Integer> list = new ArrayList<>();
-        k = k%nums.length;
-        if(nums.length==0 || nums.length<k ){
-            return;
+        k = k % nums.length;
+        reverse(nums,0,nums.length-1);
+        reverse(nums,0,k-1);
+        reverse(nums,k,nums.length-1);
+        
+        
+    }
+    public int[] reverse(int[] arr, int start, int end) {
+        while(start<end){
+            int temp = arr[start];
+            arr[start] = arr[end];
+            arr[end]= temp;
+            start++;
+            end--;
         }
-        for(int i=nums.length-k;i<nums.length;i++){
-            list.add(nums[i]);
-        }
-        for(int i=0;i<nums.length-k;i++){
-            list.add(nums[i]);
-        }
-        for(int i=0;i<list.size();i++){
-            nums[i]= list.get(i);
-        }
+        return arr;
     }
 }
