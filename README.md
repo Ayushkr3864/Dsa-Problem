@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0205-isomorphic-strings) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0217-contains-duplicate) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0242-valid-anagram) |
@@ -422,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0387-first-unique-character-in-a-string) |
@@ -495,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0918-maximum-sum-circular-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -595,4 +600,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0852-peak-index-in-a-mountain-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
