@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1814-count-nice-pairs-in-an-array) |
+| [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -587,11 +588,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1291-sequential-digits](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1291-sequential-digits) |
+| [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Number Theory
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bracket Sequences
 |  |
@@ -605,4 +608,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/0169-majority-element) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
