@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1344-angle-between-hands-of-a-clock](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2427-number-of-common-factors](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2427-number-of-common-factors) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3099-harshad-number](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Ayushkr3864/Dsa-Problem/tree/master/3536-maximum-product-of-two-digits) |
